@@ -1,6 +1,6 @@
 FROM python:3.15-slim as builder
 
-COPY --from=ghcr.io/astral-sh/uv:0.13.12 /uv /bin/uv
+COPY --from=ghcr.io/astral-sh/uv:0.13.14 /uv /bin/uv
 RUN mkdir -p /app
 COPY . /app
 
